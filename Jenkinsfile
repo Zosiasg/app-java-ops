@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Podmien URL na adres Twojego repozytorium z Zadania 4 (sprawdz tez czy galaz to main czy master)
-                git url: 'https://github.com/Zosiasg/app-java.git', branch: 'main'
+                git url: 'https://github.com/Zosiasg/app-java.git', branch: 'master'
             }
         }
 
